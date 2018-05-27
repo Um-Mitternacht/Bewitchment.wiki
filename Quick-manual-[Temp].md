@@ -68,10 +68,11 @@ At the cost of MP you can use a crystal ball to see the future of a person or to
 You can think of tarots as a seer stone replacement. Tarots offer an insight on a player status, and report some data on them, like the size of the coven, if they can transform, if they have a fortune pending, if they are [cursed](#Curses) and the level of the curse. More info here (N/A yet).
 
 ## Trinkets
-We will have baubles of all kinds. Yes, bark belt will return under a new name.  
+We will have baubles of all kinds. Yes, bark belt returned under a new name.  
 We also have 4 different brooms, one for each wood type added by the mod, with different stats and effects. They use MP to fly.  
 We have a "thread spinner".  
 We have taglocks.  
+We will have mirrors.
 
 ## Books
 There will be in-game docs, several books that you can collect inside a bigger book, that will also double as the storage of your spells, the grimoire.
