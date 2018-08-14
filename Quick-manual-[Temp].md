@@ -32,7 +32,8 @@ Fill a cauldron with water and throw in vegetables, raw meat, salt, and whatever
 ### Brewing
 Start by throwing a nether wart in boiling water. Follow up with the ingredients from the book or JEI, and add the modifiers (again, JEI). The modifiers will be applied to the last ingredient you added.
 Use an empty bottle of the type you want (normal, splash or linger) or vanilla arrows to get the end result.
-Requires MP.
+Requires MP.  
+[List of brews](https://github.com/Um-Mitternacht/Bewitchment/wiki/Brews)
 
 ## Spells
 There are spells, but the casting system is still being discussed. No more drawing glyphs on the screen though. For now, you use a scroll. MP required.
