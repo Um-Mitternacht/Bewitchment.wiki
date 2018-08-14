@@ -30,7 +30,7 @@
 - Vampires cannot stand near garlic. The closer they are, the slower they become. Getting too close damages them  
 - Vampires cannot access the dream world or astral project  
 - Vampires cannot use mirrors of any kind (Thaumcraft mirrors too maybe?)  
-- Vampires cannot use beds anymore. They use coffins instead, which can be only used during the day to sleep until daytime  
+- Vampires cannot use beds anymore. They use coffins instead, which can be only used during the day to sleep until nighttime  
 ```
 	Not sure how to handle that on servers, maybe offer integration with morpheus.  
 ```
