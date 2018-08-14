@@ -14,7 +14,8 @@ Altars are a way for a witch to collect power from nature. They will collect mor
 ## Rituals
 Witches can use chalk on the ground to draw ritual circles. There are 3 types of circle chalk, normal, end and nether, and 3 sizes of circles, of radius 3, 5 and 7. Every ritual requires a specific combination of chalks and sizes, plus some items thrown on the ground inside it. Most of them will need some power, and the behaviour when there is not enough MP depends on the ritual. Some might stop, others might just pause, and others might end in a majestic explosion.  
 Some rituals also have a maintaining MP cost, that will be drawn every tick from the most appropriate source.  
-And finally, some rituals might have a hidden condition to work, that will be explained in a future book, like the ritual of the high moon (requires it to be daytime).
+And finally, some rituals might have a hidden condition to work, that will be explained in a future book, like the ritual of the high moon (requires it to be daytime).  
+[List of rituals](https://github.com/Um-Mitternacht/Bewitchment/wiki/Rituals)
 
 ## Cauldron
 A cauldron can be used in many different ways: to craft items and liquids, to cook, to make stews, to prepare brews and a couple other things. Cauldrons require a liquid for a base, some sort of heat below it (lava, fire, [witchfire](#incantations)...), and, in some cases, MP.
