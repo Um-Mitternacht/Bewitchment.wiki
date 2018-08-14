@@ -50,9 +50,10 @@ They will return, but most of this section is still being discussed. There will 
 There will be 4 familiars, cats (rituals), toads (brewing), owls (movement), and ravens (spells). We are still discussing details on these.
 
 ## Transformations
-We use "transformation" as an umbrella term for "quest paths", like the old vampire and werewolf quests in Witchery, so some of the things we refer to as a transformation might transform absolutely nothing. Refer to their specific page to know more about them (pages N/A yet). Please __**DO NOT SUGGEST MORE PATHS, THIS MOD FEATURES THEM BUT IT'S NOT *CENTERED* AROUND THEM**__
+We use "transformation" as an umbrella term for "quest paths", like the old vampire and werewolf quests in Witchery, so some of the things we refer to as a transformation might transform absolutely nothing. Refer to their specific page to know more about them (werewolf and spectre pages N/A yet). Please __**DO NOT SUGGEST MORE PATHS, THIS MOD FEATURES THEM BUT IT'S NOT *CENTERED* AROUND THEM**__
 ### Vampires and Werewolves
   They are back, with completely revamped quest lines and powers. They are significantly weaker then their old counterpart, as we wanna make clear that one is a undead disease and one is a curse.
+ - [Vampire Powers](https://github.com/Um-Mitternacht/Bewitchment/wiki/Vampires)
 ### Spectres
   A new path that involves you dying. The path is non linear, but more like a perk tree. This also comes with significant drawbacks.
 ### Hunters
