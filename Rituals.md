@@ -1,7 +1,8 @@
 ### Ritual of the High Moon
 
 MP cost: medium/low  
-Small normal circle
+Small normal circle  
+Requires is to be daytime  
 
 - Gold ingot
 - Nether brick (item form)  
