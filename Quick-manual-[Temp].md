@@ -75,7 +75,8 @@ We will have baubles of all kinds. Yes, bark belt returned under a new name.
 We also have 4 different brooms, one for each wood type added by the mod, with different stats and effects. They use MP to fly.  
 We have a "thread spinner".  
 We have taglocks.  
-We will have mirrors.
+We will have mirrors.  
+We will have poppets and fetiches.  
 
 ## Books
 There will be in-game docs, several books that you can collect inside a bigger book, that will also double as the storage of your spells, the grimoire.
